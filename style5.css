@@ -1,0 +1,75 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #1e1e1e;
+  padding: 30px;
+  font-family: Arial, sans-serif;
+}
+
+/* Dashboard Grid */
+.dashboard {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+/* Card */
+.card {
+  background: #2a2a2a;
+  padding: 10px;
+  border-radius: 10px;
+  display: grid;
+  gap: 8px;
+}
+
+/* Grid variations */
+.grid-3x2 {
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(2, 1fr);
+}
+
+.grid-2 {
+  grid-template-columns: 2fr 1fr;
+  grid-template-rows: repeat(2, 1fr);
+}
+
+.grid-rows {
+  grid-template-rows: repeat(4, 1fr);
+}
+
+.grid-mix {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.grid-small {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.grid-stack {
+  grid-template-rows: repeat(4, 1fr);
+}
+
+/* Boxes */
+.box {
+  border-radius: 6px;
+}
+
+/* Sizes */
+.wide {
+  grid-column: span 2;
+}
+
+.tall {
+  grid-row: span 2;
+}
+
+/* Colors */
+.red { background: #f06b63; }
+.orange { background: #f4a261; }
+.yellow { background: #e9c46a; }
+.teal { background: #2ec4b6; }
+.cyan { background: #48cae4; }
